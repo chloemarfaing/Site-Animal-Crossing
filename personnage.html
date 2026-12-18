@@ -13,6 +13,7 @@
         <nav>
             <a href="index.html">Acceuil</a>
             <a href="personnage.html">Personnages</a>
+            <button id="darkMode">🌙 Dark Mode</button>
         </nav>
     </header>
 
@@ -21,21 +22,25 @@
             <h1> 🐱 Rencontre les personnages 🐶</h1>
             <p>Les personnages donnent vie à ton île et t’accompagnent chaque jour dans ton aventure. Ils sont là pour t’aider, te proposer de petits défis ou simplement partager un moment avec toi. Au fil des conversations et des services rendus, tu apprends à les connaître et de jolies amitiés se créent. </p>
         </section>
-
+<div class="tabs">
+    <button id="boutonTom">Tom Nook</button>
+    <button id="boutonMarie">Marie</button>
+    <button id="boutonKeke">Kéké Laglisse</button>
+</div>
         <section class="cartes personnages">
-            <div class="carte">
+            <div class="carte" id="tom">
                 <img src="https://cdn.mos.cms.futurecdn.net/A49SHvJd5XCM7qBAqfRDYn.jpg" alt="tom Nook">
                 <h3>Tom nook</h3>
                 <p>Il t'acceuille sur l'île et t'aide à démarrer dans le jeu</p>
             </div>
 
-            <div class="carte">
+            <div class="carte" id="marie">
                 <img src="https://www.jvfrance.com/wp-content/uploads/2020/03/1303809-marie-ac-amp_main_media_schema-1.png">
                 <h3>Marie</h3>
                 <p>Elle s’occupe de la vie de l’île depuis le bureau des résidents</p>
             </div>
 
-            <div class="carte">
+            <div class="carte" id="keke">
                 <img src="https://level-1.fr/Principal/wp-content/uploads/2020/12/animal_crossing_new_horizons_keke-1024x576.jpg" alt="Kéké Laglisse avec sa guitare">
                 <h3>Kéké Laglisse</h3>
                 <p>Ce musicien de renommé joue ses chansons pour les habitants</p>
@@ -43,6 +48,30 @@
 
         
         </section>
+<section class="combat">
+    <h2>⚔️ Le duel des habitants</h2>
+
+    <p>Qui de Tom Nook ou de Marie remportera le combat ?</p>
+
+    <div class="combattants">
+        <div class="combattant">
+            <h3>Tom Nook</h3>
+            <p id="vieTom">100 points de vie</p>
+        </div>
+
+        <div class="combattant">
+            <h3>Marie</h3>
+            <p id="vieMarie">100 points de vie</p>
+        </div>
+    </div>
+
+    <button id="lancerCombat">Lancer le combat</button>
+    <button id="resetCombat">🔄 Réinitialiser le combat</button>
+
+    <p id="resultatCombat">Que le meilleur gagne !</p>
+
+    <div id="historiqueCombat"></div>
+</section>
     </main>
 
     <footer>
@@ -50,5 +79,8 @@
         <a href="https://www.nitendo.com/fr-fr/Jeux/Jeux-Nitendo-Switch/Animal-Crossing-New-Horizons-1438623.html">Site officie du jeu</a>
 
     </footer>
+    <script src="script.js"></script>
+    <script src="combat.js"></script>
 </body>
 </html>
+
